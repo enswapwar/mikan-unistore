@@ -1,0 +1,16 @@
+"storeInfo": {
+    "title": "mikan-unistore",
+    "author": "mikann!enswapwar",
+    "description": "mikann!enswapwar is creat unistore.",
+	"dsSheet":"universal-db.tdx",
+    "dsSheetURL":"https://db.universal-team.net/unistore/universal-db.tdx",
+    "file": "mikan-unistore",
+    "url": "https://db.universal-team.net/unistore/universal-db.unistore",
+	"infoURL":"https://db.universal-team.net/unistore/universal-db-info.json"
+    "sheet": "mikan-unistore.t3x",
+    "sheetURL": "https://db.universal-team.net/unistore/universal-db.t3x",
+    "bg_index": 0,
+    "bg_sheet": 0,
+    "version": 3,
+    "revision": 2827
+}
